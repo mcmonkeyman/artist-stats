@@ -1,0 +1,765 @@
+{
+  "date": "2026-11-29",
+  "albums": [
+    {
+      "name": "Come On Pilgrim",
+      "year": 1987,
+      "tracks": [
+        {
+          "num": 1,
+          "song": "Caribou",
+          "streams": 15546914
+        },
+        {
+          "num": 2,
+          "song": "Vamos",
+          "streams": 7874984
+        },
+        {
+          "num": 3,
+          "song": "Isla De Encanta",
+          "streams": 7130550
+        },
+        {
+          "num": 4,
+          "song": "Ed Is Dead",
+          "streams": 2643762
+        },
+        {
+          "num": 5,
+          "song": "The Holiday Song",
+          "streams": 7698814
+        },
+        {
+          "num": 6,
+          "song": "Nimrod's Son",
+          "streams": 7633557
+        },
+        {
+          "num": 7,
+          "song": "I\u2019ve Been Tired",
+          "streams": 5151516
+        },
+        {
+          "num": 8,
+          "song": "Levitate Me",
+          "streams": 4531636
+        }
+      ]
+    },
+    {
+      "name": "Surfer Rosa",
+      "year": 1988,
+      "tracks": [
+        {
+          "num": 1,
+          "song": "Bone Machine",
+          "streams": 27559369
+        },
+        {
+          "num": 2,
+          "song": "Break My Body",
+          "streams": 14712081
+        },
+        {
+          "num": 3,
+          "song": "Something Against You",
+          "streams": 10817532
+        },
+        {
+          "num": 4,
+          "song": "Broken Face",
+          "streams": 10857651
+        },
+        {
+          "num": 5,
+          "song": "Gigantic",
+          "streams": 51449382
+        },
+        {
+          "num": 6,
+          "song": "River Euphrates",
+          "streams": 9226153
+        },
+        {
+          "num": 7,
+          "song": "Where Is My Mind?",
+          "streams": 1357771298
+        },
+        {
+          "num": 8,
+          "song": "Cactus",
+          "streams": 13325377
+        },
+        {
+          "num": 9,
+          "song": "Tony's Theme",
+          "streams": 6122998
+        },
+        {
+          "num": 10,
+          "song": "Oh My Golly!",
+          "streams": 5177762
+        },
+        {
+          "num": 11,
+          "song": "Vamos",
+          "streams": 7874984
+        },
+        {
+          "num": 12,
+          "song": "I'm Amazed",
+          "streams": 4182971
+        },
+        {
+          "num": 13,
+          "song": "Brick Is Red",
+          "streams": 5174404
+        }
+      ]
+    },
+    {
+      "name": "Doolittle",
+      "year": 1989,
+      "tracks": [
+        {
+          "num": 1,
+          "song": "Debaser",
+          "streams": 127580005
+        },
+        {
+          "num": 2,
+          "song": "Tame",
+          "streams": 26274206
+        },
+        {
+          "num": 3,
+          "song": "Wave of Mutilation",
+          "streams": 70005782
+        },
+        {
+          "num": 4,
+          "song": "I Bleed",
+          "streams": 24246469
+        },
+        {
+          "num": 5,
+          "song": "Here Comes Your Man",
+          "streams": 337474271
+        },
+        {
+          "num": 6,
+          "song": "Dead",
+          "streams": 13079519
+        },
+        {
+          "num": 7,
+          "song": "Monkey Gone to Heaven",
+          "streams": 129861119
+        },
+        {
+          "num": 8,
+          "song": "Mr. Grieves",
+          "streams": 21285096
+        },
+        {
+          "num": 9,
+          "song": "Crackity Jones",
+          "streams": 12349290
+        },
+        {
+          "num": 10,
+          "song": "La La Love You",
+          "streams": 32298811
+        },
+        {
+          "num": 11,
+          "song": "No. 13 Baby",
+          "streams": 12873231
+        },
+        {
+          "num": 12,
+          "song": "There Goes My Gun",
+          "streams": 10346035
+        },
+        {
+          "num": 13,
+          "song": "Hey",
+          "streams": 238582895
+        },
+        {
+          "num": 14,
+          "song": "Silver",
+          "streams": 8503033
+        },
+        {
+          "num": 15,
+          "song": "Gouge Away",
+          "streams": 78326029
+        }
+      ]
+    },
+    {
+      "name": "Bossanova",
+      "year": 1990,
+      "tracks": [
+        {
+          "num": 1,
+          "song": "Cecilia Ann",
+          "streams": 9702788
+        },
+        {
+          "num": 2,
+          "song": "Rock Music",
+          "streams": 4890974
+        },
+        {
+          "num": 3,
+          "song": "Velouria",
+          "streams": 33462001
+        },
+        {
+          "num": 4,
+          "song": "Allison",
+          "streams": 9603938
+        },
+        {
+          "num": 5,
+          "song": "Is She Weird",
+          "streams": 29956532
+        },
+        {
+          "num": 6,
+          "song": "Ana",
+          "streams": 31392467
+        },
+        {
+          "num": 7,
+          "song": "All Over the World",
+          "streams": 6061003
+        },
+        {
+          "num": 8,
+          "song": "Dig for Fire",
+          "streams": 13622112
+        },
+        {
+          "num": 9,
+          "song": "Down to the Well",
+          "streams": 3385829
+        },
+        {
+          "num": 10,
+          "song": "The Happening",
+          "streams": 8600411
+        },
+        {
+          "num": 11,
+          "song": "Blown Away",
+          "streams": 2973153
+        },
+        {
+          "num": 12,
+          "song": "Hang Wire",
+          "streams": 3185054
+        },
+        {
+          "num": 13,
+          "song": "Stormy Weather",
+          "streams": 2966079
+        },
+        {
+          "num": 14,
+          "song": "Havalina",
+          "streams": 6348970
+        }
+      ]
+    },
+    {
+      "name": "Trompe le Monde",
+      "year": 1991,
+      "tracks": [
+        {
+          "num": 1,
+          "song": "Trompe le Monde",
+          "streams": 5528401
+        },
+        {
+          "num": 2,
+          "song": "Planet of Sound",
+          "streams": 5458932
+        },
+        {
+          "num": 3,
+          "song": "Alec Eiffel",
+          "streams": 9581308
+        },
+        {
+          "num": 4,
+          "song": "The Sad Punk",
+          "streams": 2564623
+        },
+        {
+          "num": 5,
+          "song": "Head On",
+          "streams": 9402155
+        },
+        {
+          "num": 6,
+          "song": "U-Mass",
+          "streams": 13927813
+        },
+        {
+          "num": 7,
+          "song": "Palace of the Brine",
+          "streams": 2416253
+        },
+        {
+          "num": 8,
+          "song": "Letter to Memphis",
+          "streams": 4613177
+        },
+        {
+          "num": 9,
+          "song": "Bird Dream of the Olympus Mons",
+          "streams": 4909692
+        },
+        {
+          "num": 10,
+          "song": "Space (I Believe In)",
+          "streams": 1836900
+        },
+        {
+          "num": 11,
+          "song": "Subbacultcha",
+          "streams": 2308465
+        },
+        {
+          "num": 12,
+          "song": "Distance Equals Rate Times Time",
+          "streams": 1973871
+        },
+        {
+          "num": 13,
+          "song": "Lovely Day",
+          "streams": 1654393
+        },
+        {
+          "num": 14,
+          "song": "Motorway to Roswell",
+          "streams": 5334078
+        },
+        {
+          "num": 15,
+          "song": "The Navajo Know",
+          "streams": 1829412
+        }
+      ]
+    },
+    {
+      "name": "Indie Cindy",
+      "year": 2014,
+      "tracks": [
+        {
+          "num": 1,
+          "song": "What Goes Boom",
+          "streams": 1891712
+        },
+        {
+          "num": 2,
+          "song": "Greens and Blues",
+          "streams": 8732904
+        },
+        {
+          "num": 3,
+          "song": "Indie Cindy",
+          "streams": 5912658
+        },
+        {
+          "num": 4,
+          "song": "Bagboy",
+          "streams": 2171546
+        },
+        {
+          "num": 5,
+          "song": "Magdalena 318",
+          "streams": 4114731
+        },
+        {
+          "num": 6,
+          "song": "Silver Snail",
+          "streams": 1687511
+        },
+        {
+          "num": 7,
+          "song": "Blue Eyed Hexe",
+          "streams": 1632950
+        },
+        {
+          "num": 8,
+          "song": "Ring the Bell",
+          "streams": 945353
+        },
+        {
+          "num": 9,
+          "song": "Another Toe in the Ocean",
+          "streams": 1648668
+        },
+        {
+          "num": 10,
+          "song": "Andro Queen",
+          "streams": 1790945
+        },
+        {
+          "num": 11,
+          "song": "Snakes",
+          "streams": 1505757
+        },
+        {
+          "num": 12,
+          "song": "Jaime Bravo",
+          "streams": 885799
+        },
+        {
+          "num": 13,
+          "song": "Bone Machine",
+          "streams": 27559369
+        },
+        {
+          "num": 14,
+          "song": "Hey",
+          "streams": 238582895
+        },
+        {
+          "num": 15,
+          "song": "Ana",
+          "streams": 31392467
+        },
+        {
+          "num": 16,
+          "song": "Magdalena 318",
+          "streams": 4114731
+        },
+        {
+          "num": 17,
+          "song": "Snakes",
+          "streams": 1505757
+        },
+        {
+          "num": 18,
+          "song": "Indie Cindy",
+          "streams": 5912658
+        },
+        {
+          "num": 19,
+          "song": "I've Been Tired",
+          "streams": 5151516
+        },
+        {
+          "num": 20,
+          "song": "Head On",
+          "streams": 9402155
+        },
+        {
+          "num": 21,
+          "song": "The Sad Punk",
+          "streams": 2564623
+        },
+        {
+          "num": 22,
+          "song": "Distance Equals Rate Times Time",
+          "streams": 1973871
+        },
+        {
+          "num": 23,
+          "song": "Something Against You",
+          "streams": 10817532
+        },
+        {
+          "num": 24,
+          "song": "Isla De Encanta",
+          "streams": 7130550
+        },
+        {
+          "num": 25,
+          "song": "Planet of Sound",
+          "streams": 5458932
+        },
+        {
+          "num": 26,
+          "song": "Women of War",
+          "streams": 0
+        }
+      ]
+    },
+    {
+      "name": "Head Carrier",
+      "year": 2016,
+      "tracks": [
+        {
+          "num": 1,
+          "song": "Head Carrier",
+          "streams": 3668056
+        },
+        {
+          "num": 2,
+          "song": "Classic Masher",
+          "streams": 3304422
+        },
+        {
+          "num": 3,
+          "song": "Baal's Back",
+          "streams": 1696131
+        },
+        {
+          "num": 4,
+          "song": "Might as Well Be Gone",
+          "streams": 3336595
+        },
+        {
+          "num": 5,
+          "song": "Oona",
+          "streams": 2469384
+        },
+        {
+          "num": 6,
+          "song": "Talent",
+          "streams": 2061258
+        },
+        {
+          "num": 7,
+          "song": "Tenement Song",
+          "streams": 3782409
+        },
+        {
+          "num": 8,
+          "song": "Bel Esprit",
+          "streams": 2236446
+        },
+        {
+          "num": 9,
+          "song": "All I Think About Now",
+          "streams": 139916260
+        },
+        {
+          "num": 10,
+          "song": "Um Chagga Lagga",
+          "streams": 2409609
+        },
+        {
+          "num": 11,
+          "song": "Plaster of Paris",
+          "streams": 1179169
+        },
+        {
+          "num": 12,
+          "song": "All the Saints",
+          "streams": 1576515
+        }
+      ]
+    },
+    {
+      "name": "Beneath the Eyrie",
+      "year": 2019,
+      "tracks": [
+        {
+          "num": 1,
+          "song": "In the Arms of Mrs.\u00a0Mark of Cain",
+          "streams": 0
+        },
+        {
+          "num": 2,
+          "song": "On Graveyard Hill",
+          "streams": 7758114
+        },
+        {
+          "num": 3,
+          "song": "Catfish Kate",
+          "streams": 6585610
+        },
+        {
+          "num": 4,
+          "song": "This Is My Fate",
+          "streams": 986515
+        },
+        {
+          "num": 5,
+          "song": "Ready for Love",
+          "streams": 1210031
+        },
+        {
+          "num": 6,
+          "song": "Silver Bullet",
+          "streams": 1127389
+        },
+        {
+          "num": 7,
+          "song": "Long Rider",
+          "streams": 1091093
+        },
+        {
+          "num": 8,
+          "song": "Los Surfers Muertos",
+          "streams": 1363346
+        },
+        {
+          "num": 9,
+          "song": "St. Nazaire",
+          "streams": 1687124
+        },
+        {
+          "num": 10,
+          "song": "Bird of Prey",
+          "streams": 938562
+        },
+        {
+          "num": 11,
+          "song": "Daniel Boone",
+          "streams": 967109
+        },
+        {
+          "num": 12,
+          "song": "Death Horizon",
+          "streams": 873169
+        }
+      ]
+    },
+    {
+      "name": "Doggerel",
+      "year": 2022,
+      "tracks": [
+        {
+          "num": 1,
+          "song": "Nomatterday",
+          "streams": 2966571
+        },
+        {
+          "num": 2,
+          "song": "Vault of Heaven",
+          "streams": 3631450
+        },
+        {
+          "num": 3,
+          "song": "Dregs of the Wine",
+          "streams": 1431438
+        },
+        {
+          "num": 4,
+          "song": "Haunted House",
+          "streams": 1466809
+        },
+        {
+          "num": 5,
+          "song": "Get Simulated",
+          "streams": 1201232
+        },
+        {
+          "num": 6,
+          "song": "The Lord Has Come Back Today",
+          "streams": 936311
+        },
+        {
+          "num": 7,
+          "song": "Thunder and Lightning",
+          "streams": 632569
+        },
+        {
+          "num": 8,
+          "song": "There's a Moon On",
+          "streams": 4676163
+        },
+        {
+          "num": 9,
+          "song": "Pagan Man",
+          "streams": 551831
+        },
+        {
+          "num": 10,
+          "song": "Who's More Sorry Now?",
+          "streams": 628080
+        },
+        {
+          "num": 11,
+          "song": "You're Such a Sadducee",
+          "streams": 509726
+        },
+        {
+          "num": 12,
+          "song": "Doggerel",
+          "streams": 646104
+        }
+      ]
+    },
+    {
+      "name": "The Night the Zombies Came",
+      "year": 2024,
+      "tracks": [
+        {
+          "num": 1,
+          "song": "Primrose",
+          "streams": 1155407
+        },
+        {
+          "num": 2,
+          "song": "You're So Impatient",
+          "streams": 2992070
+        },
+        {
+          "num": 3,
+          "song": "Jane (The Night the Zombies Came)",
+          "streams": 638619
+        },
+        {
+          "num": 4,
+          "song": "Chicken",
+          "streams": 2776840
+        },
+        {
+          "num": 5,
+          "song": "Hypnotised",
+          "streams": 732543
+        },
+        {
+          "num": 6,
+          "song": "Johnny Good Man",
+          "streams": 559882
+        },
+        {
+          "num": 7,
+          "song": "Motoroller",
+          "streams": 1826360
+        },
+        {
+          "num": 8,
+          "song": "I Hear You Mary",
+          "streams": 389476
+        },
+        {
+          "num": 9,
+          "song": "Oyster Beds",
+          "streams": 1173193
+        },
+        {
+          "num": 10,
+          "song": "Mercy Me",
+          "streams": 471377
+        },
+        {
+          "num": 11,
+          "song": "Ernest Evans",
+          "streams": 314147
+        },
+        {
+          "num": 12,
+          "song": "Kings of the Prairie",
+          "streams": 325462
+        },
+        {
+          "num": 13,
+          "song": "The Vegas Suite",
+          "streams": 1149786
+        }
+      ]
+    }
+  ]
+}
