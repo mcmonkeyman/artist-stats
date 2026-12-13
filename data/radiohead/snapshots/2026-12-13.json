@@ -1,0 +1,559 @@
+{
+  "date": "2026-12-13",
+  "albums": [
+    {
+      "name": "Pablo Honey",
+      "year": 1993,
+      "tracks": [
+        {
+          "num": 1,
+          "song": "You",
+          "streams": 69780409
+        },
+        {
+          "num": 2,
+          "song": "Creep",
+          "streams": 3309094448
+        },
+        {
+          "num": 3,
+          "song": "How Do You?",
+          "streams": 19446704
+        },
+        {
+          "num": 4,
+          "song": "Stop Whispering",
+          "streams": 18580538
+        },
+        {
+          "num": 5,
+          "song": "Thinking About You",
+          "streams": 48612732
+        },
+        {
+          "num": 6,
+          "song": "Anyone Can Play Guitar",
+          "streams": 31452626
+        },
+        {
+          "num": 7,
+          "song": "Ripcord",
+          "streams": 14111959
+        },
+        {
+          "num": 8,
+          "song": "Vegetable",
+          "streams": 14695031
+        },
+        {
+          "num": 9,
+          "song": "Prove Yourself",
+          "streams": 13614648
+        },
+        {
+          "num": 10,
+          "song": "I Can't",
+          "streams": 14553294
+        },
+        {
+          "num": 11,
+          "song": "Lurgee",
+          "streams": 12602392
+        },
+        {
+          "num": 12,
+          "song": "Blow Out",
+          "streams": 56295871
+        }
+      ]
+    },
+    {
+      "name": "The Bends",
+      "year": 1995,
+      "tracks": [
+        {
+          "num": 1,
+          "song": "Planet Telex",
+          "streams": 64146682
+        },
+        {
+          "num": 2,
+          "song": "The Bends",
+          "streams": 83504006
+        },
+        {
+          "num": 3,
+          "song": "High and Dry",
+          "streams": 717865893
+        },
+        {
+          "num": 4,
+          "song": "Fake Plastic Trees",
+          "streams": 646350601
+        },
+        {
+          "num": 5,
+          "song": "Bones",
+          "streams": 48001850
+        },
+        {
+          "num": 6,
+          "song": "(Nice Dream)",
+          "streams": 98485178
+        },
+        {
+          "num": 7,
+          "song": "Just",
+          "streams": 330376738
+        },
+        {
+          "num": 8,
+          "song": "My Iron Lung",
+          "streams": 126142249
+        },
+        {
+          "num": 9,
+          "song": "Bullet Proof ... I Wish I Was",
+          "streams": 84755404
+        },
+        {
+          "num": 10,
+          "song": "Black Star",
+          "streams": 171160520
+        },
+        {
+          "num": 11,
+          "song": "Sulk",
+          "streams": 38122751
+        },
+        {
+          "num": 12,
+          "song": "Street Spirit (Fade Out)",
+          "streams": 219493813
+        }
+      ]
+    },
+    {
+      "name": "OK Computer",
+      "year": 1997,
+      "tracks": [
+        {
+          "num": 1,
+          "song": "Airbag",
+          "streams": 109283285
+        },
+        {
+          "num": 2,
+          "song": "Paranoid Android",
+          "streams": 333939156
+        },
+        {
+          "num": 3,
+          "song": "Subterranean Homesick Alien",
+          "streams": 125085223
+        },
+        {
+          "num": 4,
+          "song": "Exit Music (For A Film)",
+          "streams": 539124399
+        },
+        {
+          "num": 5,
+          "song": "Let Down",
+          "streams": 1045298211
+        },
+        {
+          "num": 6,
+          "song": "Karma Police",
+          "streams": 937204404
+        },
+        {
+          "num": 7,
+          "song": "Fitter Happier",
+          "streams": 42482998
+        },
+        {
+          "num": 8,
+          "song": "Electioneering",
+          "streams": 62587936
+        },
+        {
+          "num": 9,
+          "song": "Climbing Up the Walls",
+          "streams": 86171347
+        },
+        {
+          "num": 10,
+          "song": "No Surprises",
+          "streams": 1526567861
+        },
+        {
+          "num": 11,
+          "song": "Lucky",
+          "streams": 106694795
+        },
+        {
+          "num": 12,
+          "song": "The Tourist",
+          "streams": 67831964
+        }
+      ]
+    },
+    {
+      "name": "Kid A",
+      "year": 2000,
+      "tracks": [
+        {
+          "num": 1,
+          "song": "Everything In Its Right Place",
+          "streams": 326434148
+        },
+        {
+          "num": 2,
+          "song": "Kid A",
+          "streams": 52123568
+        },
+        {
+          "num": 3,
+          "song": "The National Anthem",
+          "streams": 71227358
+        },
+        {
+          "num": 4,
+          "song": "How to Disappear Completely",
+          "streams": 230459539
+        },
+        {
+          "num": 5,
+          "song": "Treefingers",
+          "streams": 45884222
+        },
+        {
+          "num": 6,
+          "song": "Optimistic",
+          "streams": 59388278
+        },
+        {
+          "num": 7,
+          "song": "In Limbo",
+          "streams": 33119698
+        },
+        {
+          "num": 8,
+          "song": "Idioteque",
+          "streams": 104876984
+        },
+        {
+          "num": 9,
+          "song": "Morning Bell",
+          "streams": 31116667
+        },
+        {
+          "num": 10,
+          "song": "Motion Picture Soundtrack",
+          "streams": 166603904
+        }
+      ]
+    },
+    {
+      "name": "Amnesiac",
+      "year": 2001,
+      "tracks": [
+        {
+          "num": 1,
+          "song": "Packt Like Sardines In a Crushd Tin Box",
+          "streams": 25389608
+        },
+        {
+          "num": 2,
+          "song": "Pyramid Song",
+          "streams": 119029325
+        },
+        {
+          "num": 3,
+          "song": "Pulk/Pull Revolving Doors",
+          "streams": 16185848
+        },
+        {
+          "num": 4,
+          "song": "You And Whose Army?",
+          "streams": 78785767
+        },
+        {
+          "num": 5,
+          "song": "I Might Be Wrong",
+          "streams": 62664914
+        },
+        {
+          "num": 6,
+          "song": "Knives Out",
+          "streams": 89997408
+        },
+        {
+          "num": 7,
+          "song": "Morning Bell/Amnesiac",
+          "streams": 15464903
+        },
+        {
+          "num": 8,
+          "song": "Dollars and Cents",
+          "streams": 16038764
+        },
+        {
+          "num": 9,
+          "song": "Hunting Bears",
+          "streams": 17882203
+        },
+        {
+          "num": 10,
+          "song": "Like Spinning Plates",
+          "streams": 16555215
+        },
+        {
+          "num": 11,
+          "song": "Life In a Glasshouse",
+          "streams": 28844549
+        }
+      ]
+    },
+    {
+      "name": "Hail to the Thief",
+      "year": 2003,
+      "tracks": [
+        {
+          "num": 1,
+          "song": "2 + 2 = 5",
+          "streams": 86934975
+        },
+        {
+          "num": 2,
+          "song": "Sit Down. Stand Up",
+          "streams": 21247833
+        },
+        {
+          "num": 3,
+          "song": "Sail To The Moon",
+          "streams": 45850490
+        },
+        {
+          "num": 4,
+          "song": "Backdrifts",
+          "streams": 18597562
+        },
+        {
+          "num": 5,
+          "song": "Go To Sleep",
+          "streams": 26850246
+        },
+        {
+          "num": 6,
+          "song": "Where I End and You Begin",
+          "streams": 39462974
+        },
+        {
+          "num": 7,
+          "song": "We Suck Young Blood",
+          "streams": 14158915
+        },
+        {
+          "num": 8,
+          "song": "The Gloaming",
+          "streams": 13199016
+        },
+        {
+          "num": 9,
+          "song": "There, There",
+          "streams": 94686379
+        },
+        {
+          "num": 10,
+          "song": "I Will",
+          "streams": 21522363
+        },
+        {
+          "num": 11,
+          "song": "A Punch Up at a Wedding",
+          "streams": 22257903
+        },
+        {
+          "num": 12,
+          "song": "Myxomatosis",
+          "streams": 25747767
+        },
+        {
+          "num": 13,
+          "song": "Scatterbrain",
+          "streams": 17054573
+        },
+        {
+          "num": 14,
+          "song": "A Wolf At the Door",
+          "streams": 51950835
+        }
+      ]
+    },
+    {
+      "name": "In Rainbows",
+      "year": 2007,
+      "tracks": [
+        {
+          "num": 1,
+          "song": "15 Step",
+          "streams": 140021339
+        },
+        {
+          "num": 2,
+          "song": "Bodysnatchers",
+          "streams": 113498315
+        },
+        {
+          "num": 3,
+          "song": "Nude",
+          "streams": 280189616
+        },
+        {
+          "num": 4,
+          "song": "Weird Fishes / Arpeggi",
+          "streams": 442012208
+        },
+        {
+          "num": 5,
+          "song": "All I Need",
+          "streams": 545700568
+        },
+        {
+          "num": 6,
+          "song": "Faust Arp",
+          "streams": 66612464
+        },
+        {
+          "num": 7,
+          "song": "Reckoner",
+          "streams": 159704916
+        },
+        {
+          "num": 8,
+          "song": "House Of Cards",
+          "streams": 160921419
+        },
+        {
+          "num": 9,
+          "song": "Jigsaw Falling Into Place",
+          "streams": 491722249
+        },
+        {
+          "num": 10,
+          "song": "Videotape",
+          "streams": 77174759
+        }
+      ]
+    },
+    {
+      "name": "The King of Limbs",
+      "year": 2011,
+      "tracks": [
+        {
+          "num": 1,
+          "song": "Bloom",
+          "streams": 25534648
+        },
+        {
+          "num": 2,
+          "song": "Morning Mr Magpie",
+          "streams": 17055597
+        },
+        {
+          "num": 3,
+          "song": "Little By Little",
+          "streams": 16106580
+        },
+        {
+          "num": 4,
+          "song": "Feral",
+          "streams": 12287282
+        },
+        {
+          "num": 5,
+          "song": "Lotus Flower",
+          "streams": 88931010
+        },
+        {
+          "num": 6,
+          "song": "Codex",
+          "streams": 50867935
+        },
+        {
+          "num": 7,
+          "song": "Give Up The Ghost",
+          "streams": 20689521
+        },
+        {
+          "num": 8,
+          "song": "Separator",
+          "streams": 25904796
+        }
+      ]
+    },
+    {
+      "name": "A Moon Shaped Pool",
+      "year": 2016,
+      "tracks": [
+        {
+          "num": 1,
+          "song": "Burn the Witch",
+          "streams": 100479998
+        },
+        {
+          "num": 2,
+          "song": "Daydreaming",
+          "streams": 102696621
+        },
+        {
+          "num": 3,
+          "song": "Decks Dark",
+          "streams": 76111887
+        },
+        {
+          "num": 4,
+          "song": "Desert Island Disk",
+          "streams": 30446303
+        },
+        {
+          "num": 5,
+          "song": "Ful Stop",
+          "streams": 35921489
+        },
+        {
+          "num": 6,
+          "song": "Glass Eyes",
+          "streams": 42838166
+        },
+        {
+          "num": 7,
+          "song": "Identikit",
+          "streams": 39294455
+        },
+        {
+          "num": 8,
+          "song": "The Numbers",
+          "streams": 29025760
+        },
+        {
+          "num": 9,
+          "song": "Present Tense",
+          "streams": 74310319
+        },
+        {
+          "num": 10,
+          "song": "Tinker Tailor Soldier Sailor Rich Man Poor Man Beggar Man Thief",
+          "streams": 22393116
+        },
+        {
+          "num": 11,
+          "song": "True Love Waits",
+          "streams": 103780075
+        }
+      ]
+    }
+  ]
+}
