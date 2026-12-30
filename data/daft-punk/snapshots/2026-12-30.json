@@ -1,0 +1,349 @@
+{
+  "date": "2026-12-30",
+  "albums": [
+    {
+      "name": "Homework",
+      "year": 1997,
+      "tracks": [
+        {
+          "num": 1,
+          "song": "Daftendirekt",
+          "streams": 14264994
+        },
+        {
+          "num": 2,
+          "song": "WDPK 83.7 FM",
+          "streams": 0
+        },
+        {
+          "num": 3,
+          "song": "Revolution 909",
+          "streams": 49686809
+        },
+        {
+          "num": 4,
+          "song": "Da Funk",
+          "streams": 143523542
+        },
+        {
+          "num": 5,
+          "song": "Phoenix",
+          "streams": 12227922
+        },
+        {
+          "num": 6,
+          "song": "Fresh",
+          "streams": 16947755
+        },
+        {
+          "num": 7,
+          "song": "Around the World",
+          "streams": 564591138
+        },
+        {
+          "num": 8,
+          "song": "Rollin' & Scratchin'",
+          "streams": 22416957
+        },
+        {
+          "num": 9,
+          "song": "Teachers",
+          "streams": 10952437
+        },
+        {
+          "num": 10,
+          "song": "High Fidelity",
+          "streams": 7478749
+        },
+        {
+          "num": 11,
+          "song": "Rock'n Roll",
+          "streams": 7067518
+        },
+        {
+          "num": 12,
+          "song": "Oh Yeah",
+          "streams": 5167969
+        },
+        {
+          "num": 13,
+          "song": "Burnin'",
+          "streams": 10707085
+        },
+        {
+          "num": 14,
+          "song": "Indo Silver Club",
+          "streams": 6810348
+        },
+        {
+          "num": 15,
+          "song": "Alive",
+          "streams": 20893057
+        },
+        {
+          "num": 16,
+          "song": "Funk Ad",
+          "streams": 5174584
+        }
+      ]
+    },
+    {
+      "name": "Discovery",
+      "year": 2001,
+      "tracks": [
+        {
+          "num": 1,
+          "song": "One More Time",
+          "streams": 1029391236
+        },
+        {
+          "num": 2,
+          "song": "Aerodynamic",
+          "streams": 115117612
+        },
+        {
+          "num": 3,
+          "song": "Digital Love",
+          "streams": 230555217
+        },
+        {
+          "num": 4,
+          "song": "Harder, Better, Faster, Stronger",
+          "streams": 524905273
+        },
+        {
+          "num": 5,
+          "song": "Crescendolls",
+          "streams": 54764104
+        },
+        {
+          "num": 6,
+          "song": "Nightvision",
+          "streams": 43130888
+        },
+        {
+          "num": 7,
+          "song": "Superheroes",
+          "streams": 49357982
+        },
+        {
+          "num": 8,
+          "song": "High Life",
+          "streams": 46629385
+        },
+        {
+          "num": 9,
+          "song": "Something About Us",
+          "streams": 388031632
+        },
+        {
+          "num": 10,
+          "song": "Voyager",
+          "streams": 145754988
+        },
+        {
+          "num": 11,
+          "song": "Veridis Quo",
+          "streams": 301090319
+        },
+        {
+          "num": 12,
+          "song": "Short Circuit",
+          "streams": 33065496
+        },
+        {
+          "num": 13,
+          "song": "Face to Face",
+          "streams": 132772179
+        },
+        {
+          "num": 14,
+          "song": "Too Long",
+          "streams": 38449647
+        }
+      ]
+    },
+    {
+      "name": "Human AfterAll",
+      "year": 2005,
+      "tracks": [
+        {
+          "num": 1,
+          "song": "Human After All",
+          "streams": 44407777
+        },
+        {
+          "num": 2,
+          "song": "The Prime Time of Your Life",
+          "streams": 13008401
+        },
+        {
+          "num": 3,
+          "song": "Robot Rock",
+          "streams": 117902276
+        },
+        {
+          "num": 4,
+          "song": "Steam Machine",
+          "streams": 6738904
+        },
+        {
+          "num": 5,
+          "song": "Make Love",
+          "streams": 41116833
+        },
+        {
+          "num": 6,
+          "song": "The Brainwasher",
+          "streams": 5640903
+        },
+        {
+          "num": 7,
+          "song": "On/Off",
+          "streams": 0
+        },
+        {
+          "num": 8,
+          "song": "Television Rules the Nation",
+          "streams": 12055062
+        },
+        {
+          "num": 9,
+          "song": "Technologic",
+          "streams": 92020719
+        },
+        {
+          "num": 10,
+          "song": "Emotion",
+          "streams": 8181854
+        },
+        {
+          "num": 11,
+          "song": "Robot Rock",
+          "streams": 117902276
+        },
+        {
+          "num": 12,
+          "song": "Human After All",
+          "streams": 44407777
+        },
+        {
+          "num": 13,
+          "song": "Technologic",
+          "streams": 92020719
+        },
+        {
+          "num": 14,
+          "song": "The Brainwasher",
+          "streams": 5640903
+        },
+        {
+          "num": 15,
+          "song": "The Prime Time of Your Life",
+          "streams": 13008401
+        },
+        {
+          "num": 16,
+          "song": "Human After All",
+          "streams": 44407777
+        },
+        {
+          "num": 17,
+          "song": "Technologic",
+          "streams": 92020719
+        },
+        {
+          "num": 18,
+          "song": "Human After All",
+          "streams": 44407777
+        },
+        {
+          "num": 19,
+          "song": "Technologic",
+          "streams": 92020719
+        },
+        {
+          "num": 20,
+          "song": "Robot Rock",
+          "streams": 117902276
+        }
+      ]
+    },
+    {
+      "name": "RandomAccessMemories",
+      "year": 2013,
+      "tracks": [
+        {
+          "num": 1,
+          "song": "Give Life Back to Music",
+          "streams": 168711038
+        },
+        {
+          "num": 2,
+          "song": "The Game of Love",
+          "streams": 88514160
+        },
+        {
+          "num": 3,
+          "song": "Giorgio by Moroder",
+          "streams": 180198513
+        },
+        {
+          "num": 4,
+          "song": "Within",
+          "streams": 91295264
+        },
+        {
+          "num": 5,
+          "song": "Instant Crush",
+          "streams": 0
+        },
+        {
+          "num": 6,
+          "song": "Lose Yourself to Dance",
+          "streams": 0
+        },
+        {
+          "num": 7,
+          "song": "Touch",
+          "streams": 0
+        },
+        {
+          "num": 8,
+          "song": "Get Lucky",
+          "streams": 9345976
+        },
+        {
+          "num": 9,
+          "song": "Beyond",
+          "streams": 68531448
+        },
+        {
+          "num": 10,
+          "song": "Motherboard",
+          "streams": 51289374
+        },
+        {
+          "num": 11,
+          "song": "Fragments of Time",
+          "streams": 0
+        },
+        {
+          "num": 12,
+          "song": "Doin' It Right",
+          "streams": 0
+        },
+        {
+          "num": 13,
+          "song": "Contact",
+          "streams": 61036574
+        },
+        {
+          "num": 14,
+          "song": "Horizon",
+          "streams": 0
+        }
+      ]
+    }
+  ]
+}
